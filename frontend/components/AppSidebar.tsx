@@ -17,6 +17,7 @@ type SidebarMode = 'expanded' | 'collapsed' | 'hover'
 
 const NAV_ITEMS = [
   { href: '/', title: 'Início', icon: '🏠' },
+  { href: '/billing', title: 'Billing', icon: '💳' },
 ]
 
 function AppSidebar() {
